@@ -12,7 +12,7 @@ header .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:spac
 nav{display:flex;flex-wrap:wrap;gap:4px 18px}
 nav a{color:var(--dark);text-decoration:none;padding:8px 0}
 nav a[aria-current]{border-bottom:2px solid var(--green)}
-.hero{background:linear-gradient(90deg,#102b3fe6,#102b3f99 55%,#102b3f33),var(--dark) url(img/ella.webp) center/cover no-repeat;color:#fff;padding:60px 0 120px}
+.hero{background:linear-gradient(90deg,#102b3fe6,#102b3f99 55%,#102b3f33),var(--dark) url(photos/ella-train.webp) center/cover no-repeat;color:#fff;padding:60px 0 120px}
 .hero h1 em{font-style:normal;color:#F2C968;display:block}
 .ticks{display:flex;flex-wrap:wrap;gap:6px 22px;list-style:none;padding:0;margin:18px 0 0;font-size:.95rem}
 .ticks li::before{content:"✓ ";color:#F2C968}
