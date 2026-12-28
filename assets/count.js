@@ -57,10 +57,10 @@
   }, true);
 
   var words = {
-    en: ['May we count your visit? It helps us improve this site. Google Analytics uses cookies for this, only if you agree.', 'Yes, count it', 'No thanks', 'Cookie policy'],
-    si: ['ඔබේ පැමිණීම ගණන් කරන්නට අවසරද? මෙම අඩවිය වැඩිදියුණු කිරීමට එය උපකාරී වේ. ඔබ එකඟ වුවහොත් පමණක් Google Analytics කුකීස් භාවිත කරයි.', 'ඔව්', 'එපා', 'කුකී ප්‍රතිපත්තිය'],
-    ta: ['உங்கள் வருகையைக் கணக்கிடலாமா? இந்தத் தளத்தை மேம்படுத்த அது உதவும். நீங்கள் ஒப்புக்கொண்டால் மட்டுமே Google Analytics குக்கீகளைப் பயன்படுத்தும்.', 'ஆம்', 'வேண்டாம்', 'குக்கீ கொள்கை'],
-    hi: ['क्या हम आपकी विज़िट गिन सकते हैं? इससे साइट को बेहतर बनाने में मदद मिलती है। आपकी सहमति पर ही Google Analytics कुकीज़ का उपयोग करेगा।', 'हाँ', 'नहीं', 'कुकी नीति']
+    en: ['Is it OK to count your visit? It helps us write better Sri Lanka guides. We use Google Analytics cookies.', 'Yes, that is OK', 'No thanks', 'Cookie policy'],
+    si: ['ඔබේ පැමිණීම ගණන් කළාට කමක් නැද්ද? වඩා හොඳ මාර්ගෝපදේශ ලියන්න එය උදව් වෙනවා. අපි Google Analytics කුකීස් භාවිත කරනවා.', 'ඔව්, කමක් නැහැ', 'එපා', 'කුකී ප්‍රතිපත්තිය'],
+    ta: ['உங்கள் வருகையைக் கணக்கிடலாமா? சிறந்த பயண வழிகாட்டிகளை எழுத அது உதவும். Google Analytics குக்கீகளைப் பயன்படுத்துகிறோம்.', 'ஆம், சரி', 'வேண்டாம்', 'குக்கீ கொள்கை'],
+    hi: ['क्या हम आपकी विज़िट गिन सकते हैं? इससे हमें बेहतर गाइड लिखने में मदद मिलती है। हम Google Analytics कुकीज़ का उपयोग करते हैं।', 'हाँ, ठीक है', 'नहीं', 'कुकी नीति']
   };
   function ask() {
     if (document.getElementById('count-ask')) return;
