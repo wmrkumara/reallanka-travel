@@ -24,16 +24,17 @@
     if (back.value && back.value < depart.value) back.value = depart.value;
   });
   function dm(v) { return v.slice(8, 10) + v.slice(5, 7); }
-  var marker = form.dataset.marker ? '?marker=' + encodeURIComponent(form.dataset.marker) : '';
+  var base = form.dataset.affiliate || '';
+  function out(u) { return base ? base + encodeURIComponent(u) : u; }
   document.querySelectorAll('a[data-from]').forEach(function (a) {
-    a.href = 'https://www.aviasales.com/search/' + a.dataset.from + dm(depart.value) + 'CMB' + dm(back.value) + '1' + marker;
+    a.href = out('https://www.aviasales.com/search/' + a.dataset.from + dm(depart.value) + 'CMB' + dm(back.value) + '1');
+    if (base) a.rel = 'sponsored nofollow noopener';
   });
   form.addEventListener('submit', function (e) {
     e.preventDefault();
     var f = form.elements;
     var url = 'https://www.aviasales.com/search/' + f.from.value + dm(f.depart.value) + 'CMB' +
       (f.back.value ? dm(f.back.value) : '') + f.adults.value;
-    url += marker;
-    window.open(url, '_blank', 'noopener');
+        window.open(out(url), '_blank', 'noopener');
   });
 })();
