@@ -24,7 +24,9 @@
     if (back.value && back.value < depart.value) back.value = depart.value;
   });
   function dm(v) { return v.slice(8, 10) + v.slice(5, 7); }
-  var base = form.dataset.affiliate || '';
+  // Each page has its own sub ID, so reports show which page earned.
+  var page = location.pathname.replace(/^\/|\/$/g, '').replace(/[^a-z0-9]+/g, '_') || 'home';
+  var base = (form.dataset.affiliate || '').replace('sub_id=reallanka_web', 'sub_id=reallanka_' + page);
   function out(u) { return base ? base + encodeURIComponent(u) : u; }
   document.querySelectorAll('a[data-from]').forEach(function (a) {
     a.href = out('https://www.aviasales.com/search/' + a.dataset.from + dm(depart.value) + 'CMB' + dm(back.value) + '1');
